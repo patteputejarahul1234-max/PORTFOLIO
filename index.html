@@ -132,10 +132,9 @@
     .parallax-wrap::before {
       content:'';
       position:absolute;
-      inset:8% 6%;
-      border-radius:50%;
-      background:radial-gradient(circle at 50% 48%, rgba(245,158,11,0.16), rgba(186,230,253,0.07) 52%, transparent 74%);
-      filter:blur(34px);
+      inset:10% 8%;
+      background:radial-gradient(circle at 55% 45%, rgba(245,158,11,0.14), rgba(186,230,253,0.06) 55%, transparent 75%);
+      filter:blur(32px);
       z-index:-1;
       pointer-events:none;
     }
@@ -149,9 +148,9 @@
       object-position:center bottom;
       display:block;
       mix-blend-mode:lighten;
-      filter:contrast(1.1) brightness(1.04);
-      -webkit-mask-image:radial-gradient(circle at 50% 46%, #000 44%, rgba(0,0,0,0.68) 62%, transparent 82%);
-      mask-image:radial-gradient(circle at 50% 46%, #000 44%, rgba(0,0,0,0.68) 62%, transparent 82%);
+      filter:contrast(1.12) brightness(1.04);
+      -webkit-mask-image:radial-gradient(ellipse 56% 62% at 52% 48%, #000 42%, rgba(0,0,0,0.55) 64%, transparent 86%);
+      mask-image:radial-gradient(ellipse 56% 62% at 52% 48%, #000 42%, rgba(0,0,0,0.55) 64%, transparent 86%);
     }
     .hero-status { display:inline-flex; align-items:center; gap:8px; padding:6px 14px; border:1px solid var(--border); border-radius:100px; font-size:11px; letter-spacing:0.1em; color:var(--muted); margin-bottom:28px; background:var(--bg2); }
     .hero-status-dot { width:6px; height:6px; border-radius:50%; background:#22c55e; }
