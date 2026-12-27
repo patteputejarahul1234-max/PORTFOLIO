@@ -211,29 +211,37 @@
     .exp-row {
       padding: 30px 20px;
       border-radius: 4px;
-      transition: background .2s ease, border-color .2s ease, transform .15s ease;
+      transition: background .2s ease, border-color .2s ease;
     }
-    .exp-row:hover {
+    .exp-row:hover,
+    .exp-row:active,
+    .exp-row:focus-within {
       background: var(--amber-soft);
       border-color: rgba(245, 194, 66, 0.55);
+      box-shadow: none;
+      transform: none;
     }
-    .exp-row:active {
-      transform: scale(0.992);
-      background: var(--amber-glow);
+
+    .project-row:hover,
+    .project-row:active,
+    .project-row:focus-within {
+      background: var(--amber-soft);
+      border-color: rgba(245, 194, 66, 0.55);
+      box-shadow: none;
+      transform: none;
     }
+
     .cert-card {
-      transition: transform .22s ease, border-color .22s ease, box-shadow .22s ease, background .22s ease;
+      transition: background .2s ease, border-color .2s ease;
     }
-    .cert-card:hover {
-      transform: translateY(-4px);
-      border-color: rgba(186, 230, 253, 0.55);
-      border-top-color: var(--diamond);
-      background: var(--bg2);
-      box-shadow: 0 14px 34px rgba(125, 211, 252, 0.12);
-    }
-    .cert-card:active {
-      transform: translateY(-1px) scale(0.99);
-      border-color: var(--amber);
+    .cert-card:hover,
+    .cert-card:active,
+    .cert-card:focus-within {
+      background: var(--amber-soft);
+      border-color: rgba(245, 194, 66, 0.55);
+      border-top-color: var(--amber);
+      box-shadow: none;
+      transform: none;
     }
     .ticker-track { display:flex; width:max-content; animation:ticker 30s linear infinite; }
     .ticker-item { display:flex; align-items:center; gap:12px; padding:0 28px; font-family:var(--font-display); font-size:14px; letter-spacing:2px; color:#000; white-space:nowrap; font-weight:600; }
